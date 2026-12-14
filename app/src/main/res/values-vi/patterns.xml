@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="oneplus_clock">(.*)\\nBáo thức sẽ đổ chuông lại vào (?:.*).</string>
     <string name="blackyhawky_clock">(.*)\\nBáo lại cho tới (?:.*)</string>
     <string name="samsung_clock_v2">(.*)\\nChuông báo được đặt sau (?:.*). Chọn để hủy.</string>
     <string name="samsung_reminder">(.*) \\(đã tạm dừng\\)</string>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="oneplus_clock">(.*)\\nএলাৰ্ম (?:.*)ত পুনৰ ৰিং হ’ব৷</string>
+</resources>

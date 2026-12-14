@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="oneplus_clock">(.*)\\nLa sveglia suonerà di nuovo alle (?:.*).</string>
     <string name="blackyhawky_clock">(.*)\\nRimanda fino alle (?:.*)</string>
     <string name="samsung_clock_v2">(.*)\\nSveglia impostata alle (?:.*). Selezionare per annullare.</string>
     <string name="samsung_reminder">(.*) \\(rinvio attivato\\)</string>

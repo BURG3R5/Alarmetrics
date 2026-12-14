@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="oneplus_clock">(.*)\\nLa alarma sonará de nuevo a las (?:.*).</string>
+</resources>

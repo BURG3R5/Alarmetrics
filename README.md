@@ -31,6 +31,7 @@ events.
 - Samsung Clock
 - Samsung Reminder
 - BlackyHawky's Clock<sup>[[repo ↗]](https://github.com/BlackyHawky/Clock)</sup>
+- OnePlus Clock
 
 If your preferred alarm app isn't on this list, you can raise a request from the app settings.
 

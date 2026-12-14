@@ -7,4 +7,5 @@
     <string name="samsung_calendar">(.*) \\(snoozed\\)</string>
     <string name="samsung_reminder">(.*) \\(snoozed\\)</string>
     <string name="blackyhawky_clock">(.*)\\nSnoozing until (?:.*)</string>
+    <string name="oneplus_clock">(.*)\\nAlarm will ring again at (?:.*).</string>
 </resources>
