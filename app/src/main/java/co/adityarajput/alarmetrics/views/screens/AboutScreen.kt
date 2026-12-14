@@ -17,6 +17,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import co.adityarajput.alarmetrics.BuildConfig
 import co.adityarajput.alarmetrics.R
 import co.adityarajput.alarmetrics.views.Theme
 import co.adityarajput.alarmetrics.views.components.AppBar
@@ -62,7 +63,7 @@ fun AboutScreen(goBack: () -> Unit) {
                                 SpanStyle(
                                     MaterialTheme.colorScheme.primary,
                                     fontWeight = FontWeight.Bold,
-                                )
+                                ),
                             ) { append(stringResource(R.string.app_name)) }
                             append(stringResource(R.string.app_description))
                         },
@@ -99,7 +100,7 @@ fun AboutScreen(goBack: () -> Unit) {
                     Alignment.CenterHorizontally,
                 ) {
                     Text(
-                        "v${stringResource(R.string.app_version)}",
+                        "v${BuildConfig.VERSION_NAME}",
                         Modifier.padding(
                             top = dimensionResource(R.dimen.padding_large),
                             bottom = dimensionResource(R.dimen.padding_small),
@@ -130,7 +131,7 @@ private fun AboutCard(content: @Composable ColumnScope.() -> Unit) {
     Card(
         Modifier
             .fillMaxWidth()
-            .padding(dimensionResource(R.dimen.padding_small))
+            .padding(dimensionResource(R.dimen.padding_small)),
     ) { content() }
 }
 
