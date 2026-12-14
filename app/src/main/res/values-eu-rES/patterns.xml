@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="oneplus_clock">(.*)\\nAlarmak berriro joko du ordu honetan: (?:.*).</string>
     <string name="samsung_clock_v2">(.*)\\nAlarma jarrita (?:.*)-\\(e\\)rako. Hautatu ezeztatzea.</string>
     <string name="samsung_reminder">(.*) \\(lozorroan\\)</string>
     <string name="samsung_calendar">(.*) \\(lozorroan\\)</string>

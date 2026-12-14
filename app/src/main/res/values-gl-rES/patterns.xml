@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="oneplus_clock">(.*)\\nA alarma soará de novo ás (?:.*).</string>
     <string name="samsung_clock_v2">(.*)\\nAlarma programada para (?:.*). Seleccionar para cancelar.</string>
     <string name="samsung_reminder">(.*) \\(repetido\\)</string>
     <string name="samsung_calendar">(.*) \\(repetido\\)</string>

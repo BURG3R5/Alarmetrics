@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="oneplus_clock">(.*)\\nLa alarma sonará de nuevo a las (?:.*).</string>
     <string name="blackyhawky_clock">(.*)\\nPospuesta hasta: (?:.*)</string>
     <string name="android_clock">(.*)\\nPospuesta hasta: (?:.*)</string>
     <string name="google_clock">Alarma pospuesta\\n(?:.*) - (.*)</string>

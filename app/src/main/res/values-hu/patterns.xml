@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="oneplus_clock">(.*)\\nA riasztás ekkor szólal meg legközelebb: (?:.*).</string>
     <string name="blackyhawky_clock">(.*)\\nSzundi (?:.*) időpontig</string>
     <string name="samsung_clock_v2">(.*)\\nÉbresztés beállítva a köv. időpontra: (?:.*). Válassza ki a törléshez.</string>
     <string name="samsung_reminder">(.*) \\(szundi módban\\)</string>

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="oneplus_clock">(.*)\\n(?:.*) Lembrar-me Mais Tarde</string>
     <string name="blackyhawky_clock">(.*)\\nEm soneca até (?:.*)</string>
     <string name="android_clock">(.*)\\nEm soneca até (?:.*)</string>
 </resources>

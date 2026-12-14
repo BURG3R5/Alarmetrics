@@ -33,6 +33,11 @@ enum class AlarmApp(val `package`: String, val displayName: String, val patterns
         "com.best.deskclock",
         "BlackyHawky Clock",
         listOf(R.string.blackyhawky_clock),
+    ),
+    ONEPLUS_CLOCK(
+        "com.oneplus.deskclock",
+        "OnePlus Clock",
+        listOf(R.string.oneplus_clock),
     );
 
     fun extractAlarmTitle(
